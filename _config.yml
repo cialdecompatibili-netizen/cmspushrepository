@@ -1,12 +1,12 @@
 # SITE CONFIGURATION
-baseurl: "/Type-on-Strap"
-url: "https://sylhare.github.io"
+baseurl: "/cmspushrepository"
+url: "https://cialdecompatibili-netizen.github.io"
 
 # THEME-SPECIFIC CONFIGURATION
-title: Type on Strap                                    # site's title
-description: "A website with blog posts and pages"      # used by search engines
+title: cmspushrepository                                # site's title
+description: "Blog personale ispirato a heidloff.net"    # used by search engines
 avatar: assets/img/triangle.png                         # Empty for no avatar in navbar
-favicon: assets/favicon.ico                             # Icon displayed in the tab
+favicon: assets/favicon.ico                              # Icon displayed in the tab
 
 # Header and footer text
 header_text: Change <code>header_text</code> in <code>_config.yml</code>  # Change Blog header text
@@ -64,4 +64,4 @@ exclude:
   - "test-results"
 
 # theme: type-on-strap                                  # if using the theme as a jekyll theme gem
-remote_theme: sylhare/Type-on-Strap                     # If using as a remote_theme in github
+# remote_theme: sylhare/Type-on-Strap                    # disabilitato: usiamo i file del tema già presenti in locale
